@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="cs">
+  <head>
+    <script src="https://cdn.jsdelivr.net/npm/p5@1.11.10/lib/p5.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/p5@1.11.10/lib/addons/p5.sound.min.js"></script>
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Vánoční hra</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        text-align: center;
+        background-color: #f0f8ff;
+        background-image: url('images/christmas-bg.jpg');
+        background-size: cover;
+        background-position: center;
+        margin: 0;
+        padding: 20px;
+      }
+      header, footer {
+        background-color: #0f1a1e;
+        color: white;
+        padding: 10px 0;
+        margin-bottom: 20px;
+      }
+      header img {
+        width: 50px;
+        vertical-align: middle;
+      }
+      p {
+        font-size: 18px;
+        color: #84979c;
+      }
+      #game-container {
+        display: inline-block;
+        border: 2px solid #000;
+        background-color: #ffffff;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <p><img src="images/snowflake.svg" alt="Vánoční vločka"></p>
+      <h1>Vánoční hra</h1>
+    </header>
+    <main>
+      <p>Chytej padající objekty pomocí šipek vlevo a vpravo.</p>
+      <p>Chycením sněhových vloček zvětšujete velikost hráče, ale vyhněte se sazím a kapkám!</p>
+      <p>Dosáhněte maximální velikosti a vyhrajte!</p>
+      <div id="game-container"></div>
+    </main>
+    <footer>
+      <p>&copy; 2025 Vánoční hra. Všechna práva vyhrazena.</p>
+    </footer>
+    <script src="./classes/FallingObject.js"></script>
+    <script src="./classes/Soot.js"></script>
+    <script src="./classes/Snowflake.js"></script>
+    <script src="./classes/Raindrop.js"></script>
+    <script src="./classes/Player.js"></script>    
+    <script src="sketch.js"></script>
+  </body>
+</html>
